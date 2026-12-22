@@ -38,6 +38,7 @@ DICOM skill that you can download, zip, and provide to Claude, Codex, or Gemini.
 | Run de-identification in streaming mode | [`SparkOcrDicomDeIdentificationV2Streaming.ipynb`](SparkOcrDicomDeIdentificationV2Streaming.ipynb) | Spark Structured Streaming example based on the V2 image/OCR pipeline. |
 | Try pretrained de-identification pipelines | [`SparkOcrDicomPretrainedPipelines.ipynb`](SparkOcrDicomPretrainedPipelines.ipynb) | Compares ready-made minimal, full anonymization, and pseudonymization DICOM pipelines. |
 | Skip the frames without text | [`SparkOcrDicomFlaggingPretrainedPipelines.ipynb`](SparkOcrDicomFlaggingPretrainedPipelines.ipynb) | Compares the Fast-only and the text flagging (Lite + Fast) pretrained pipelines, and when flagging pays off. |
+| Better OCR and PHI NER for flagging | [`SparkOcrDicomDeidFlaggingV2.ipynb`](SparkOcrDicomDeidFlaggingV2.ipynb) | Compares `dicom_deid_generic_augmented_flagging_ov` with its v2: new text recognition model in `ImageToTextV4` and FlashBERT PHI NER. |
 | Pipeline Builder Clinical NER Models | [`SparkOcrDicomPipelineBuilder.ipynb`](SparkOcrDicomPipelineBuilder.ipynb) | Latest notebook to help wrap dicom pipelines around state of the Healthcare clinical pretrained pipelines. |
 
 ## Tags & Strategy Files
